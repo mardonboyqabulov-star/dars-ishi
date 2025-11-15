@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.td {
+    width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.bok{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    margin: 10px;
+}
+
+.td {
+    padding: 30px;
+}
+
+.item{
+width: 50px;
+height: 50px;
+border-radius: 8px;
+border: 1px;
+background: #F7941F;
+border: 1px solid #000000
+}
+
+.bok2{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    margin: 10px;
+}
+
+.intem{
+ width: 50px;
+height: 50px;
+border-radius: 8px;
+border: 1px;
+background: #F7941F;
+border: 1px solid #000000;
+gap: 8px;
+}
+
+
+
+.bok3{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 10px;
+}
+.bok4{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+.bok5{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    margin: 10px;
+}
+.bok6{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: end;
+    margin: 10px;
+}
+.bok8{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+.bok9{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: space-around;
+    margin: 10px;
+}
+.bok10{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    margin: 10px;
+}
+
+.bok20{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+    margin: 10px;
+}
+.bok45{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 10px;
+    gap: 5px;
+}
+.bok62{
+    width: 240px;
+    height: 240px;
+    background: #995DB5;
+    border-radius:8px;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+
+
+
+
+
+
+
+
